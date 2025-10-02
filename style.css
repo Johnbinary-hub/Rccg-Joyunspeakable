@@ -1,0 +1,268 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: black;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* Navigation */
+.links {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #fffdd0;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  border-bottom: 2px solid blue;
+}
+
+.links a {
+  color: blue;
+  font-size: 14px;
+  font-weight: bold;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.links a:hover {
+  color: white;
+  background: blue;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  width: 100%;
+  max-width: 1200px;
+  margin: 40px auto;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.hero-img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+  filter: brightness(70%);
+}
+
+.welcome-text-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.welcome {
+  color: #FFFDD0;
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+.welcome-2 {
+  color: #FFFDD0;
+  font-size: 1.4rem;
+  font-style: italic;
+  margin: 10px 0 20px;
+}
+
+button {
+  background-color: blue;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: white;
+  color: blue;
+  border: 2px solid blue;
+}
+
+/* Activities */
+h3 {
+  color: white;
+  text-align: center;
+  font-size: 28px;
+  margin: 40px 0 20px;
+}
+
+.activity {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto 40px;
+  padding: 0 20px;
+}
+
+.activity1 {
+  background: #FFFDD0;
+  color: black;
+  text-align: center;
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px solid blue;
+  transition: 0.3s;
+}
+.activity1:hover {
+  transform: translateY(-5px);
+}
+
+/* About Us */
+.aboutus1 {
+  color: white;
+  text-align: center;
+  margin: 40px 0 20px;
+  font-size: 28px;
+}
+
+.aboutus {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.church-img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  display: block;
+}
+
+.about-text-cointainer {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.about-text {
+  color: white;
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 15px;
+  border-radius: 8px;
+}
+
+/* Ministries */
+h5 {
+  color: white;
+  font-size: 28px;
+  text-align: center;
+  margin: 40px 0 20px;
+}
+
+.our-ministry-cointainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto 40px;
+  padding: 0 20px;
+}
+
+.ministry {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  height: 150px;
+  border: 1px solid #fffdd0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .welcome {
+    font-size: 2rem;
+  }
+  .welcome-2 {
+    font-size: 1.1rem;
+  }
+  button {
+    padding: 10px 16px;
+    font-size: 0.9rem;
+  }
+}
+/* Footer */
+.footer {
+  background: #111;
+  color: #fffdd0;
+  padding: 40px 20px 20px;
+  margin-top: 40px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.footer h4 {
+  margin-bottom: 15px;
+  font-size: 18px;
+  color: white;
+}
+
+.footer p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+}
+
+.footer-links a {
+  color: #fffdd0;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: blue;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  font-size: 13px;
+  color: #aaa;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-container {
+    text-align: center;
+  }
+}
